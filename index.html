@@ -17,9 +17,9 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">Fuaad Quran Reflections<br>Effective date: 18 December 2026</p>
+    <p class="meta">Fuaad Quran Reflections<br>Effective date: 22 December 2026</p>
 
-    <p>This privacy policy explains how the Fuaad Quran Reflections app (package name com.fuaad.quran) handles information. The app is free, has no ads, and does not ask you to create an account.</p>
+    <p>This privacy policy explains how the Fuaad Quran Reflections app (package name com.fuaad.quran) handles information. The app is free, has no ads, uses no analytics or tracking, and does not ask you to create an account. The developer does not collect any personal information through the app.</p>
 
     <h2>Information stored on your device</h2>
     <p>The app keeps the following on your device so your reading can continue:</p>
@@ -28,36 +28,53 @@
       <li>Notes and reflections you write</li>
       <li>Reflections you add yourself</li>
       <li>Cached verse text</li>
-      <li>Your streak count and the last day you reflected</li>
+      <li>Your streak count and the last day you opened the app</li>
+      <li>Your progress in The Unread Sky</li>
+      <li>Your last reading spot in the Full Quran (Resume Spot)</li>
+      <li>Your text size setting</li>
       <li>Surah and reflection text you download for offline use</li>
       <li>Recitation audio you download for offline listening</li>
     </ul>
+    <p>The fonts, styling, Arabic roots and surah order data used by the app are included in the app itself and do not need an internet connection.</p>
     <p>This information stays on your device. The app does not send it to the developer.</p>
+
+    <h2>Backup file</h2>
+    <p>If you use Backup, the app saves a JSON file with your bookmarks, notes, added reflections, streak, Unread Sky progress, reading spot and text size to the Downloads folder on your device. That file stays on your device unless you choose to share or move it yourself. If you restore from a backup file, you pick that file from your device, and the app reads it on your device only.</p>
 
     <h2>Images you save</h2>
     <p>If you save a Story Card, the app writes that image to Pictures/Fuaad Quran on your device. Sharing a card opens the share options on your phone, and the image is passed only to the app you choose.</p>
 
+    <h2>Sharing and links</h2>
+    <p>When you share a verse or open a link, such as WhatsApp, Telegram, X, Instagram, the Quranic Arabic Corpus, or the Open Email App button in Report an Issue, the app you choose or your browser opens it. Anything you then send is handled by that service under its own privacy policy.</p>
+
     <h2>Information the app requests from other services</h2>
-    <p>To show verses, play recitation and display fonts, the app connects over HTTPS to these services:</p>
+    <p>To show verses, play recitation and sync verse timings, the app connects over HTTPS to these services:</p>
     <ul>
-      <li>Al-Quran Cloud, for the Arabic Uthmani text and the Saheeh International translation</li>
-      <li>EveryAyah and QuranicAudio, for the recitation of Shaikh Yasser Al-Dosari</li>
-      <li>mp3quran.net, for verse timings</li>
-      <li>Google Fonts and the Tailwind CSS CDN, for fonts and styling</li>
+      <li>Al-Quran Cloud (api.alquran.cloud), for the surah list, the Arabic Uthmani text and the Saheeh International translation</li>
+      <li>EveryAyah (everyayah.com), for single ayah recitation by Shaikh Yasser Al-Dosari</li>
+      <li>QuranicAudio (download.quranicaudio.com), for full surah recitation by Shaikh Yasser Al-Dosari</li>
+      <li>Quran.com (api.quran.com), for verse timings of the full surah recitation</li>
+      <li>mp3quran.net (www.mp3quran.net), for verse timings if Quran.com timings are not available</li>
     </ul>
-    <p>These services may receive technical details that are part of a normal web request, such as your IP address. The app does not send them your bookmarks, notes or reflections.</p>
+    <p>These services may receive technical details that are part of a normal web request, such as your IP address and the surah or ayah being requested. The app does not send them your bookmarks, notes or reflections.</p>
 
     <h2>Device backup</h2>
     <p>Android backup is allowed for this app. If backup is turned on for your Google account, Android may include the app's local data in that backup. That backup is handled by Google under your account settings.</p>
 
     <h2>Permissions</h2>
-    <p>The app uses internet access to load Quran text, translation, audio and fonts. On older Android versions it may also use storage access so a saved Story Card can be written to your pictures.</p>
+    <ul>
+      <li>Internet (INTERNET): to load Quran text, translation, recitation audio and verse timings from the services listed above.</li>
+      <li>Storage (WRITE_EXTERNAL_STORAGE), only on Android 9 and older: so a saved Story Card or backup file can be written to your pictures or Downloads folder. Newer Android versions do not need it.</li>
+      <li>Wake lock (WAKE_LOCK): used only while a full surah is playing, so recitation can keep playing when the screen turns off.</li>
+      <li>Foreground service and media playback (FOREGROUND_SERVICE, FOREGROUND_SERVICE_MEDIA_PLAYBACK): used only to keep full surah recitation playing in the background and show its media controls.</li>
+      <li>Notifications (POST_NOTIFICATIONS), optional and only on Android 13 and newer: lets the app show the playback notification with lock screen and notification media controls. The app asks for it once, when full surah playback first starts. If you decline, recitation still plays.</li>
+    </ul>
 
     <h2>Children</h2>
     <p>The app does not collect personal information from anyone, including children.</p>
 
     <h2>Deleting your data</h2>
-    <p>You can delete bookmarks, notes, added reflections and offline downloads from inside the app. Uninstalling the app removes the data stored by the app on your device. Images you saved to Pictures/Fuaad Quran stay in your pictures until you delete them.</p>
+    <p>You can delete bookmarks, notes, added reflections and offline downloads from inside the app. Uninstalling the app removes the data stored by the app on your device. Images you saved to Pictures/Fuaad Quran and backup files you saved to Downloads stay on your device until you delete them.</p>
 
     <h2>Changes</h2>
     <p>If this policy changes, the updated version will be posted at this page with a new effective date.</p>
